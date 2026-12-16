@@ -1,0 +1,13 @@
+{
+  "itemGroup.jessemod": "Example Mod Tab",
+  "block.jessemod.example_block": "Example Block",
+  "item.jessemod.example_item": "Example Item",
+
+  "jessemod.configuration.title": "JesseMod Configs",
+  "jessemod.configuration.section.jessemod.common.toml": "JesseMod Configs",
+  "jessemod.configuration.section.jessemod.common.toml.title": "JesseMod Configs",
+  "jessemod.configuration.items": "Item List",
+  "jessemod.configuration.logDirtBlock": "Log Dirt Block",
+  "jessemod.configuration.magicNumberIntroduction": "Magic Number Text",
+  "jessemod.configuration.magicNumber": "Magic Number"
+}
